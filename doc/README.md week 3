@@ -1,0 +1,19 @@
+AtmoGraph – Week 3: GNN Engineering
+
+Backend Development
+
+- Develop Graph Neural Network using PyTorch Geometric.
+- Train the model to predict downstream supply chain delays.
+- Use upstream disruption features for prediction.
+- Analyze the impact on connected graph nodes.
+
+Frontend Development
+
+- Build predictive overlay components using React.
+- Highlight at-risk nodes in the supply chain graph.
+- Display ML prediction results visually.
+- Use red color to identify high-risk nodes.
+
+Goal
+
+To predict supply chain disruptions using GNN and visualize affected nodes through an interactive dashboard.
