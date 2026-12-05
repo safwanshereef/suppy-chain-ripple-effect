@@ -17,3 +17,9 @@ Frontend Development
 Goal
 
 To predict supply chain disruptions using GNN and visualize affected nodes through an interactive dashboard.
+### Week 3
+
+- Trained a Graph Neural Network (PyTorch Geometric) to predict the delay in days for every port, plant and customer
+- Trained on simulated disruption scenarios on the real graph
+- Saved the predictions in Neo4j and in predictions.json
+- Added a GNN prediction mode to the dashboard, with a Top predicted delays box
