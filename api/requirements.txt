@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+websockets
+torch
+torch_geometric
+spacy
+numpy
