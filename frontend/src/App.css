@@ -145,3 +145,38 @@
   padding: 10px 14px;
   font-size: 13px;
 }
+
+.live-bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 16px 8px;
+  font-size: 13px;
+}
+.live-bar input[type=text] {
+  flex: 1;
+  min-width: 260px;
+  background: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+.live-bar button {
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+.slider {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+}
