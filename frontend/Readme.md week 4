@@ -1,0 +1,5 @@
+### Week 4
+
+- Built a FastAPI server that holds the trained GNN and the spaCy news reader
+- A news headline sent to the server updates the predictions for every node and is pushed to the dashboard through a WebSocket
+- Added a Days ahead slider (Now, 30, 60 and 90 days) to the dashboard
